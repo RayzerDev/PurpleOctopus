@@ -2,7 +2,7 @@
   "dependencies": {
     "colour": "^0.7.1",
     "discord.js": "^14.28.1",
-    "mysql2": "^3.24.6"
+    "mysql2": "^3.26.1"
   },
   "scripts": {
     "test": "node --test test/"
